@@ -33,7 +33,7 @@ int main (int argc, char *argv[]) {
         perror("Такого файла нет.\nПожалуйсто перезапутите программу :)\n");
         return 1;}
         if (flag_status == 1) {
-            printf("%lld ", nomer_stroky);
+            printf("%lld)", nomer_stroky);
             fflush(stdout);
             // приказываем проге незамедлительно выводит nomer_stroky.Если мы это не сделаем то printf сработает только после write хотя если смотреть на код такого не должно быть.Но вот такие приколы у системного рограммирования :)
         }
@@ -47,7 +47,7 @@ int main (int argc, char *argv[]) {
                 // Выводим на консоль содержимое массива keis по одному символу.
                 if (keis[index] == '\n') {
                     nomer_stroky ++;
-                    printf("%lld ", nomer_stroky);
+                    printf("%lld)", nomer_stroky);
                     fflush(stdout);
                     // приказываем проге незамедлительно выводит nomer_stroky.Если мы это не сделаем то printf сработает только после write хотя если смотреть на код такого не должно быть.Но вот такие приколы у системного рограммирования :)
                 }
